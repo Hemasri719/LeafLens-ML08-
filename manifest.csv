@@ -1,0 +1,37 @@
+image_id,filepath,plant_species,label,capture_device,location_group,lighting_group,annotator,license,is_duplicate,blur_score,brightness,quality_status
+12.jpeg,data/raw/Healthy/12.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,12,standard_light,Hemasri_C,Original_Consented_Self,False,9185.02,124.96,Valid
+14.jpeg,data/raw/Healthy/14.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,14,standard_light,Hemasri_C,Original_Consented_Self,False,9198.53,130.72,Valid
+15.jpeg,data/raw/Healthy/15.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,15,standard_light,Hemasri_C,Original_Consented_Self,False,8344.53,128.3,Valid
+22.jpeg,data/raw/Healthy/22.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,22,standard_light,Hemasri_C,Original_Consented_Self,False,8131.48,128.25,Valid
+23.jpeg,data/raw/Healthy/23.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,23,standard_light,Hemasri_C,Original_Consented_Self,False,8202.89,128.78,Valid
+24.jpeg,data/raw/Healthy/24.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,24,standard_light,Hemasri_C,Original_Consented_Self,False,7885.2,128.85,Valid
+27.jpeg,data/raw/Healthy/27.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,27,standard_light,Hemasri_C,Original_Consented_Self,False,120.92,48.46,Valid
+31.jpeg,data/raw/Healthy/31.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,31,standard_light,Hemasri_C,Original_Consented_Self,False,73.56,48.06,Flagged: Image is blurry (score: 73.6)
+34.jpeg,data/raw/Healthy/34.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,34,standard_light,Hemasri_C,Original_Consented_Self,False,147.27,47.19,Valid
+35.jpeg,data/raw/Healthy/35.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,35,standard_light,Hemasri_C,Original_Consented_Self,True,120.92,48.46,Flagged: OK
+37.jpeg,data/raw/Healthy/37.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,37,standard_light,Hemasri_C,Original_Consented_Self,True,73.56,48.06,Flagged: Image is blurry (score: 73.6)
+40.jpeg,data/raw/Healthy/40.jpeg,Citrus_limon,Healthy_Green,Smartphone_Camera,40,standard_light,Hemasri_C,Original_Consented_Self,False,117.71,47.54,Valid
+1.jpeg,data/raw/Yellow/1.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,1,standard_light,Hemasri_C,Original_Consented_Self,False,7975.91,118.88,Valid
+16.jpeg,data/raw/Yellow/16.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,16,standard_light,Hemasri_C,Original_Consented_Self,False,142.1,49.21,Valid
+17.jpeg,data/raw/Yellow/17.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,17,standard_light,Hemasri_C,Original_Consented_Self,False,172.41,48.5,Valid
+18.jpeg,data/raw/Yellow/18.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,18,standard_light,Hemasri_C,Original_Consented_Self,False,181.88,49.35,Valid
+2.jpeg,data/raw/Yellow/2.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,2,standard_light,Hemasri_C,Original_Consented_Self,False,7202.73,119.92,Valid
+20.jpeg,data/raw/Yellow/20.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,20,standard_light,Hemasri_C,Original_Consented_Self,False,79.57,49.23,Flagged: Image is blurry (score: 79.6)
+21.jpeg,data/raw/Yellow/21.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,21,standard_light,Hemasri_C,Original_Consented_Self,False,91.24,48.86,Valid
+3.jpeg,data/raw/Yellow/3.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,3,standard_light,Hemasri_C,Original_Consented_Self,False,7543.52,119.09,Valid
+4.jpeg,data/raw/Yellow/4.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,4,standard_light,Hemasri_C,Original_Consented_Self,False,5952.83,123.47,Valid
+5.jpeg,data/raw/Yellow/5.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,5,standard_light,Hemasri_C,Original_Consented_Self,False,9461.42,126.2,Valid
+6.jpeg,data/raw/Yellow/6.jpeg,Citrus_limon,Yellow_Leaf,Smartphone_Camera,6,standard_light,Hemasri_C,Original_Consented_Self,False,7007.43,120.95,Valid
+10.jpeg,data/raw/Brown/10.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,10,standard_light,Hemasri_C,Original_Consented_Self,False,7689.96,127.26,Valid
+11.jpeg,data/raw/Brown/11.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,11,standard_light,Hemasri_C,Original_Consented_Self,False,7466.6,127.78,Valid
+13.jpeg,data/raw/Brown/13.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,13,standard_light,Hemasri_C,Original_Consented_Self,False,7840.17,126.97,Valid
+28.jpeg,data/raw/Brown/28.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,28,standard_light,Hemasri_C,Original_Consented_Self,False,90.63,46.32,Valid
+29.jpeg,data/raw/Brown/29.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,29,standard_light,Hemasri_C,Original_Consented_Self,False,64.28,46.49,Flagged: Image is blurry (score: 64.3)
+30.jpeg,data/raw/Brown/30.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,30,standard_light,Hemasri_C,Original_Consented_Self,False,172.47,45.01,Valid
+32.jpeg,data/raw/Brown/32.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,32,standard_light,Hemasri_C,Original_Consented_Self,True,172.47,45.01,Flagged: OK
+33.jpeg,data/raw/Brown/33.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,33,standard_light,Hemasri_C,Original_Consented_Self,False,123.51,46.9,Valid
+38.jpeg,data/raw/Brown/38.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,38,standard_light,Hemasri_C,Original_Consented_Self,False,100.96,47.0,Valid
+39.jpeg,data/raw/Brown/39.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,39,standard_light,Hemasri_C,Original_Consented_Self,True,100.96,47.0,Flagged: OK
+7.jpeg,data/raw/Brown/7.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,7,standard_light,Hemasri_C,Original_Consented_Self,False,7652.86,124.6,Valid
+8.jpeg,data/raw/Brown/8.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,8,standard_light,Hemasri_C,Original_Consented_Self,False,6501.6,127.61,Valid
+9.jpeg,data/raw/Brown/9.jpeg,Citrus_limon,Brown_Or_Damaged,Smartphone_Camera,9,standard_light,Hemasri_C,Original_Consented_Self,False,8256.52,125.53,Valid

@@ -1,0 +1,4 @@
+=== LEAFLENS (Citrus limon) ACCEPTANCE TESTS | 2026-11-28 10:22:03 ===
+[AT-01] PASS | Split group column='location_group', overlap_count=0
+[AT-02] PASS | Dim image quality check returned is_valid=False
+[AT-03] PASS | Missing artifacts=[]

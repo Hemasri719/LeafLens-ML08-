@@ -1,0 +1,3 @@
+model,accuracy,macro_precision,macro_recall,macro_f1
+Baseline_RF,1.0,1.0,1.0,1.0
+MobileNetV2_CNN,1.0,1.0,1.0,1.0
